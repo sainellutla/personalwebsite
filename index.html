@@ -205,8 +205,8 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12
       <h1>Sai Sharan Nellutla</h1>
       <p class="lede">Hey, I'm Sai! Welcome to my little corner of the internet. I'm a senior at Sierra High School who loves computer science, building things, and figuring out how stuff works. Lately, I'm most drawn to AI: how it thinks, where it's headed, and how we can build it to do good.</p>
       <ul class="links">
-        <li><a href="https://github.com/sainellutla" rel="me">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/sai-sharan-nellutla-0b0809357/" rel="me">LinkedIn</a></li>
+        <li><a href="https://github.com/sainellutla" rel="me noopener" target="_blank">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/sai-sharan-nellutla-0b0809357/" rel="me noopener" target="_blank">LinkedIn</a></li>
       </ul>
     </div>
     <img src="images/portrait.webp" width="1122" height="1122" alt="Portrait of Sai Sharan Nellutla">
@@ -216,28 +216,28 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12
     <h2 id="h-research">Research</h2>
     <div class="grid">
       <article>
-        <a class="pic" href="https://github.com/sainellutla/premise-free-nli" tabindex="-1"><img src="images/premise-free-nli.webp" width="1280" height="800" alt="Bar chart of SNLI test accuracy: majority baseline 34.3%, second sentence only 64.0%, both sentences 70.1%" loading="lazy" decoding="async"></a>
+        <a class="pic" href="https://github.com/sainellutla/premise-free-nli" tabindex="-1" rel="noopener" target="_blank"><img src="images/premise-free-nli.webp" width="1280" height="800" alt="Bar chart of SNLI test accuracy: majority baseline 34.3%, second sentence only 64.0%, both sentences 70.1%" loading="lazy" decoding="async"></a>
         <h3>What can a model learn without the premise?</h3>
         <p class="meta">Independent project. Python, scikit-learn, SHAP</p>
         <p>Language inference models are meant to compare two sentences. I trained simple models that see only the second one. Logistic regression still reached 64.0% on the SNLI test set, against a 34.3% majority baseline and 70.1% for a model that sees both. Most of the signal was in single words. The repository includes the results, the figures and a log of the problems I ran into.</p>
         <ul class="links">
-          <li><a href="https://research-archive.org/index.php/rars/preprint/view/4369">Preprint (Research Archive of Rising Scholars)</a></li>
-          <li><a href="https://github.com/sainellutla/premise-free-nli">Code and results</a></li>
+          <li><a href="https://research-archive.org/index.php/rars/preprint/view/4369" rel="noopener" target="_blank">Preprint (Research Archive of Rising Scholars)</a></li>
+          <li><a href="https://github.com/sainellutla/premise-free-nli" rel="noopener" target="_blank">Code and results</a></li>
         </ul>
       </article>
       <article>
-        <a class="pic" href="https://github.com/sainellutla/neuron-explanations-nli" tabindex="-1"><img src="images/neuron-explanations.webp" width="1280" height="800" alt="Diagram of the formula found for neuron 473: “sleeping” is not in the hypothesis, and either the hypothesis has a plural noun or the premise has a singular noun. It matches the neuron’s activity with an IoU of 0.583." loading="lazy" decoding="async"></a>
+        <a class="pic" href="https://github.com/sainellutla/neuron-explanations-nli" tabindex="-1" rel="noopener" target="_blank"><img src="images/neuron-explanations.webp" width="1280" height="800" alt="Diagram of the formula found for neuron 473: “sleeping” is not in the hypothesis, and either the hypothesis has a plural noun or the premise has a singular noun. It matches the neuron’s activity with an IoU of 0.583." loading="lazy" decoding="async"></a>
         <h3>Explaining neurons in language models</h3>
         <p class="meta">AI research intern, AIEA Lab, UC Santa Cruz</p>
         <p>I worked on pipelines that describe when individual neurons fire. This repository holds my onboarding task, built on the published Compositional Explanations of Neurons code. It covers the fixes needed to run it on Windows, formulas for ten neurons, and a script that diagnoses inactive ones.</p>
-        <ul class="links"><li><a href="https://github.com/sainellutla/neuron-explanations-nli">Code and results</a></li></ul>
+        <ul class="links"><li><a href="https://github.com/sainellutla/neuron-explanations-nli" rel="noopener" target="_blank">Code and results</a></li></ul>
       </article>
       <article>
-        <a class="pic" href="https://github.com/sainellutla/causal-constrained-counterfactual-explanations" tabindex="-1"><img src="images/causal-graph.webp" width="1280" height="800" alt="The project’s causal graph. Age leads to education and marital status, education to occupation and hours per week, and occupation to capital gain. All of them except marital status also lead to income." loading="lazy" decoding="async"></a>
+        <a class="pic" href="https://github.com/sainellutla/causal-constrained-counterfactual-explanations" tabindex="-1" rel="noopener" target="_blank"><img src="images/causal-graph.webp" width="1280" height="800" alt="The project’s causal graph. Age leads to education and marital status, education to occupation and hours per week, and occupation to capital gain. All of them except marital status also lead to income." loading="lazy" decoding="async"></a>
         <h3>Causal counterfactual explanations</h3>
         <p class="meta">Research project. PyTorch, XGBoost, NetworkX</p>
         <p>A counterfactual shows what would have to change for a model to decide differently. This project compares four ways of generating them on the Adult Income dataset. It also measures whether each suggested change fits a hand-specified causal graph.</p>
-        <ul class="links"><li><a href="https://github.com/sainellutla/causal-constrained-counterfactual-explanations">Code and results</a></li></ul>
+        <ul class="links"><li><a href="https://github.com/sainellutla/causal-constrained-counterfactual-explanations" rel="noopener" target="_blank">Code and results</a></li></ul>
       </article>
       <article>
         <div class="pic"><img src="images/cancer-metastasis.webp" width="1280" height="800" alt="Illustration of cells leaving a tumor and settling in two other places" loading="lazy" decoding="async"></div>
@@ -252,71 +252,71 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12
     <h2 id="h-products">Products</h2>
     <div class="grid">
       <article class="feature">
-        <a class="pic" href="https://uma-labs.vercel.app/context.html" tabindex="-1"><img src="images/uma-context.webp" width="1280" height="800" alt="Uma Context page, with a drawing of an open book and the words “A smaller prompt. A clearer answer.”" loading="lazy" decoding="async"></a>
+        <a class="pic" href="https://uma-labs.vercel.app/context.html" tabindex="-1" rel="noopener" target="_blank"><img src="images/uma-context.webp" width="1280" height="800" alt="Uma Context page, with a drawing of an open book and the words “A smaller prompt. A clearer answer.”" loading="lazy" decoding="async"></a>
         <div>
           <h3>Uma Labs</h3>
           <p class="meta">Co-founder, with Abhi Nair. Uma Context won 1st place AI/ML at FireHacks</p>
           <p>A studio that builds developer tools and everyday software. Our main project is Uma Context, a Python package that shortens the text an AI app retrieves before sending it to a language model. A small model running locally scores each sentence against the question and drops the ones that don't help. In an example run in the README, total tokens fell 43% and estimated cost fell about 30%.</p>
           <ul class="links">
-            <li><a href="https://uma-labs.vercel.app/">Website</a></li>
-            <li><a href="https://github.com/sainellutla/uma">Uma Context code (GitHub)</a></li>
-            <li><a href="https://pypi.org/project/uma-context/">PyPI</a></li>
-            <li><a href="https://uma-labs.vercel.app/context.html">Uma Context</a></li>
+            <li><a href="https://uma-labs.vercel.app/" rel="noopener" target="_blank">Website</a></li>
+            <li><a href="https://github.com/sainellutla/uma" rel="noopener" target="_blank">Uma Context code (GitHub)</a></li>
+            <li><a href="https://pypi.org/project/uma-context/" rel="noopener" target="_blank">PyPI</a></li>
+            <li><a href="https://uma-labs.vercel.app/context.html" rel="noopener" target="_blank">Uma Context</a></li>
           </ul>
         </div>
         <ul class="tools">
           <li>
-            <a class="pic" href="https://uma-labs.vercel.app/batchanchor.html" tabindex="-1"><img src="images/batchanchor.webp" width="800" height="500" alt="Uma BatchAnchor page, with a drawing of an anchor wrapped in rope" loading="lazy" decoding="async"></a>
+            <a class="pic" href="https://uma-labs.vercel.app/batchanchor.html" tabindex="-1" rel="noopener" target="_blank"><img src="images/batchanchor.webp" width="800" height="500" alt="Uma BatchAnchor page, with a drawing of an anchor wrapped in rope" loading="lazy" decoding="async"></a>
             <div>
-              <h4><a href="https://uma-labs.vercel.app/batchanchor.html">BatchAnchor</a></h4>
+              <h4><a href="https://uma-labs.vercel.app/batchanchor.html" rel="noopener" target="_blank">BatchAnchor</a></h4>
               <p>A Python library that lets interrupted batch jobs resume.</p>
             </div>
           </li>
           <li>
-            <a class="pic" href="https://uma-labs.vercel.app/keep.html" tabindex="-1"><img src="images/keep.webp" width="800" height="500" alt="Uma Keep page, with a drawing of a green box full of papers" loading="lazy" decoding="async"></a>
+            <a class="pic" href="https://uma-labs.vercel.app/keep.html" tabindex="-1" rel="noopener" target="_blank"><img src="images/keep.webp" width="800" height="500" alt="Uma Keep page, with a drawing of a green box full of papers" loading="lazy" decoding="async"></a>
             <div>
-              <h4><a href="https://uma-labs.vercel.app/keep.html">Keep</a></h4>
+              <h4><a href="https://uma-labs.vercel.app/keep.html" rel="noopener" target="_blank">Keep</a></h4>
               <p>A Chrome extension for saving pages and notes.</p>
             </div>
           </li>
           <li>
-            <a class="pic" href="https://uma-labs.vercel.app/scrub.html" tabindex="-1"><img src="images/scrub.webp" width="800" height="500" alt="Uma Scrub page, with a drawing of a brush sweeping table cells" loading="lazy" decoding="async"></a>
+            <a class="pic" href="https://uma-labs.vercel.app/scrub.html" tabindex="-1" rel="noopener" target="_blank"><img src="images/scrub.webp" width="800" height="500" alt="Uma Scrub page, with a drawing of a brush sweeping table cells" loading="lazy" decoding="async"></a>
             <div>
-              <h4><a href="https://uma-labs.vercel.app/scrub.html">Scrub</a></h4>
+              <h4><a href="https://uma-labs.vercel.app/scrub.html" rel="noopener" target="_blank">Scrub</a></h4>
               <p>A private CSV cleaner.</p>
             </div>
           </li>
         </ul>
       </article>
       <article>
-        <a class="pic" href="https://volunteerplug.com/" tabindex="-1"><img src="images/volunteerplug.webp" width="1280" height="800" alt="VolunteerPlug home page, with the headline “Find Your Way to Make a Difference”" loading="lazy" decoding="async"></a>
+        <a class="pic" href="https://volunteerplug.com/" tabindex="-1" rel="noopener" target="_blank"><img src="images/volunteerplug.webp" width="1280" height="800" alt="VolunteerPlug home page, with the headline “Find Your Way to Make a Difference”" loading="lazy" decoding="async"></a>
         <h3>VolunteerPlug</h3>
         <p class="meta">Founder</p>
         <p>A site where students can find, save and sign up for local volunteer opportunities. I built it after a classmate told me they couldn't find any. A scraper gathers listings, and a local model helps filter out unreliable ones.</p>
-        <ul class="links"><li><a href="https://volunteerplug.com/">Website</a></li></ul>
+        <ul class="links"><li><a href="https://volunteerplug.com/" rel="noopener" target="_blank">Website</a></li></ul>
       </article>
       <article>
-        <a class="pic" href="https://mystudysync.com/" tabindex="-1"><img src="images/mystudysync.webp" width="1280" height="800" alt="MyStudySync website, showing a paper plane and the words “Your exam is coming.”" loading="lazy" decoding="async"></a>
+        <a class="pic" href="https://mystudysync.com/" tabindex="-1" rel="noopener" target="_blank"><img src="images/mystudysync.webp" width="1280" height="800" alt="MyStudySync website, showing a paper plane and the words “Your exam is coming.”" loading="lazy" decoding="async"></a>
         <h3>MyStudySync</h3>
         <p class="meta">Founder</p>
         <p>A study planner that turns a student's exam material into a day-by-day plan, with notes and flashcards.</p>
-        <ul class="links"><li><a href="https://mystudysync.com/">Website</a></li></ul>
+        <ul class="links"><li><a href="https://mystudysync.com/" rel="noopener" target="_blank">Website</a></li></ul>
       </article>
       <article>
-        <a class="pic" href="https://github.com/sainellutla/fixity" tabindex="-1"><img src="images/fixity.webp" width="1280" height="800" alt="Illustration of a city map with four numbered pins and a reply to the first one" loading="lazy" decoding="async"></a>
+        <a class="pic" href="https://github.com/sainellutla/fixity" tabindex="-1" rel="noopener" target="_blank"><img src="images/fixity.webp" width="1280" height="800" alt="Illustration of a city map with four numbered pins and a reply to the first one" loading="lazy" decoding="async"></a>
         <h3>Fixity</h3>
         <p class="meta">Team project. 3rd place overall, Sierra Hacks. TypeScript, React</p>
         <p>A civic app demo where residents pin local problems on a map and city leaders respond publicly. It ranks reports by urgency and drafts a plan for fixing each one.</p>
-        <ul class="links"><li><a href="https://github.com/sainellutla/fixity">Code</a></li></ul>
+        <ul class="links"><li><a href="https://github.com/sainellutla/fixity" rel="noopener" target="_blank">Code</a></li></ul>
       </article>
       <article>
-        <a class="pic" href="https://gaba-ca.vercel.app/" tabindex="-1"><img src="images/gaba-california.webp" width="1280" height="800" alt="GABA California home page, with the headline “California’s builders, in one room.”" loading="lazy" decoding="async"></a>
+        <a class="pic" href="https://gaba-ca.vercel.app/" tabindex="-1" rel="noopener" target="_blank"><img src="images/gaba-california.webp" width="1280" height="800" alt="GABA California home page, with the headline “California’s builders, in one room.”" loading="lazy" decoding="async"></a>
         <h3>GABA California</h3>
         <p class="meta">Founder. Next.js, TypeScript</p>
         <p>The website and application form for the California chapter of a community for student builders, founders, engineers and researchers.</p>
         <ul class="links">
-          <li><a href="https://gaba-ca.vercel.app/">Website</a></li>
-          <li><a href="https://github.com/sainellutla/gaba-california">Code</a></li>
+          <li><a href="https://gaba-ca.vercel.app/" rel="noopener" target="_blank">Website</a></li>
+          <li><a href="https://github.com/sainellutla/gaba-california" rel="noopener" target="_blank">Code</a></li>
         </ul>
       </article>
     </div>
@@ -326,28 +326,28 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12
     <h2 id="h-more">More code</h2>
     <div class="grid code">
       <article>
-        <a class="pic" href="https://github.com/sainellutla/chessengine" tabindex="-1"><img src="images/chess-engine.webp" width="1280" height="800" alt="Illustration of a chessboard partway through a Ruy Lopez opening" loading="lazy" decoding="async"></a>
-        <h3><a href="https://github.com/sainellutla/chessengine">Chess engine</a></h3>
+        <a class="pic" href="https://github.com/sainellutla/chessengine" tabindex="-1" rel="noopener" target="_blank"><img src="images/chess-engine.webp" width="1280" height="800" alt="Illustration of a chessboard partway through a Ruy Lopez opening" loading="lazy" decoding="async"></a>
+        <h3><a href="https://github.com/sainellutla/chessengine" rel="noopener" target="_blank">Chess engine</a></h3>
         <p>A playable engine with alpha-beta search, an opening book and three difficulty levels. Standard-library Python only.</p>
       </article>
       <article>
-        <a class="pic" href="https://github.com/sainellutla/csihackssieve" tabindex="-1"><img src="images/sieve.webp" width="1280" height="800" alt="Illustration of many lines of text passing through a sieve, with only three highlighted lines coming out" loading="lazy" decoding="async"></a>
-        <h3><a href="https://github.com/sainellutla/csihackssieve">Sieve</a></h3>
+        <a class="pic" href="https://github.com/sainellutla/csihackssieve" tabindex="-1" rel="noopener" target="_blank"><img src="images/sieve.webp" width="1280" height="800" alt="Illustration of many lines of text passing through a sieve, with only three highlighted lines coming out" loading="lazy" decoding="async"></a>
+        <h3><a href="https://github.com/sainellutla/csihackssieve" rel="noopener" target="_blank">Sieve</a></h3>
         <p>A hackathon demo that filters retrieved text and compares the result side by side with standard retrieval.</p>
       </article>
       <article>
-        <a class="pic" href="https://github.com/sainellutla/aircanvas" tabindex="-1"><img src="images/air-canvas.webp" width="1280" height="800" alt="Illustration of a hand marked with tracking points, drawing a colorful line with its index finger" loading="lazy" decoding="async"></a>
-        <h3><a href="https://github.com/sainellutla/aircanvas">Air Canvas</a></h3>
+        <a class="pic" href="https://github.com/sainellutla/aircanvas" tabindex="-1" rel="noopener" target="_blank"><img src="images/air-canvas.webp" width="1280" height="800" alt="Illustration of a hand marked with tracking points, drawing a colorful line with its index finger" loading="lazy" decoding="async"></a>
+        <h3><a href="https://github.com/sainellutla/aircanvas" rel="noopener" target="_blank">Air Canvas</a></h3>
         <p>Draw in the air with hand gestures tracked by a webcam, with shape tools and undo.</p>
       </article>
       <article>
-        <a class="pic" href="https://github.com/sainellutla/slicefury" tabindex="-1"><img src="images/slice-fury.webp" width="1280" height="800" alt="Illustration of a watermelon and an orange being sliced in half" loading="lazy" decoding="async"></a>
-        <h3><a href="https://github.com/sainellutla/slicefury">Slice Fury</a></h3>
+        <a class="pic" href="https://github.com/sainellutla/slicefury" tabindex="-1" rel="noopener" target="_blank"><img src="images/slice-fury.webp" width="1280" height="800" alt="Illustration of a watermelon and an orange being sliced in half" loading="lazy" decoding="async"></a>
+        <h3><a href="https://github.com/sainellutla/slicefury" rel="noopener" target="_blank">Slice Fury</a></h3>
         <p>A fruit-slicing webcam game where your index finger is the blade.</p>
       </article>
       <article>
-        <a class="pic" href="https://github.com/sainellutla/invisibility-cloak" tabindex="-1"><img src="images/invisible-cloak.webp" width="1280" height="800" alt="Illustration of a person in a blue cloak. Half of it has vanished, showing the room behind." loading="lazy" decoding="async"></a>
-        <h3><a href="https://github.com/sainellutla/invisibility-cloak">Invisible Cloak</a></h3>
+        <a class="pic" href="https://github.com/sainellutla/invisibility-cloak" tabindex="-1" rel="noopener" target="_blank"><img src="images/invisible-cloak.webp" width="1280" height="800" alt="Illustration of a person in a blue cloak. Half of it has vanished, showing the room behind." loading="lazy" decoding="async"></a>
+        <h3><a href="https://github.com/sainellutla/invisibility-cloak" rel="noopener" target="_blank">Invisible Cloak</a></h3>
         <p>Makes anything blue vanish from a live webcam feed, using OpenCV color detection.</p>
       </article>
     </div>
@@ -357,17 +357,17 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12
     <h2 id="h-experience">Experience</h2>
     <div class="rows">
       <article>
-        <a class="pic" href="https://blanklabs.vercel.app/" tabindex="-1"><img src="images/blank-labs.webp" width="1280" height="800" alt="Blank Labs home page, with the words “Exploring the frontier of artificial intelligence.”" loading="lazy" decoding="async"></a>
+        <a class="pic" href="https://blanklabs.vercel.app/" tabindex="-1" rel="noopener" target="_blank"><img src="images/blank-labs.webp" width="1280" height="800" alt="Blank Labs home page, with the words “Exploring the frontier of artificial intelligence.”" loading="lazy" decoding="async"></a>
         <div>
-          <h3><a href="https://blanklabs.vercel.app/">Team lead and principal investigator, Blank Labs</a></h3>
+          <h3><a href="https://blanklabs.vercel.app/" rel="noopener" target="_blank">Team lead and principal investigator, Blank Labs</a></h3>
           <p class="meta">Independent AI/ML research lab. 11th-12th grade</p>
           <p>Founded and led a research lab for high school students, recruiting and managing interns and guiding projects from initial ideas to papers. Built a collaborative environment for sharing ideas and receiving feedback. The lab's research archive has received over 20,000 visits and supported multiple papers.</p>
         </div>
       </article>
       <article>
-        <a class="pic" href="https://futureforgehacks.vercel.app/" tabindex="-1"><img src="images/future-forge-hacks.webp" width="1280" height="800" alt="Future Forge Hackathon home page, with the headline “Build. Connect. Hack. Empower.”" loading="lazy" decoding="async"></a>
+        <a class="pic" href="https://futureforgehacks.vercel.app/" tabindex="-1" rel="noopener" target="_blank"><img src="images/future-forge-hacks.webp" width="1280" height="800" alt="Future Forge Hackathon home page, with the headline “Build. Connect. Hack. Empower.”" loading="lazy" decoding="async"></a>
         <div>
-          <h3><a href="https://futureforgehacks.vercel.app/">Hackathon organizer, Future Forge &amp; Bridge the Gap Hacks</a></h3>
+          <h3><a href="https://futureforgehacks.vercel.app/" rel="noopener" target="_blank">Hackathon organizer, Future Forge &amp; Bridge the Gap Hacks</a></h3>
           <p class="meta">Co-founder and organizer. 12th grade</p>
           <p>Co-founded Future Forge Hacks, an online hackathon that welcomed 150 participants and 72 submissions, and built its project submission portal. Independently organized Bridge the Gap Hacks for 132 participants. Across both events, the programs reached 280 students and 96 projects, expanding access to technology beyond traditional tech hubs.</p>
         </div>
@@ -401,8 +401,8 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12
 <footer>
   <span>Sai Sharan Nellutla</span>
   <ul class="links">
-    <li><a href="https://github.com/sainellutla">GitHub</a></li>
-    <li><a href="https://www.linkedin.com/in/sai-sharan-nellutla-0b0809357/">LinkedIn</a></li>
+    <li><a href="https://github.com/sainellutla" rel="noopener" target="_blank">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/sai-sharan-nellutla-0b0809357/" rel="noopener" target="_blank">LinkedIn</a></li>
     <li><button id="replay" type="button">Replay intro</button></li>
   </ul>
 </footer>
