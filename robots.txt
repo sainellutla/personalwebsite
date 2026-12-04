@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sainellutla.github.io/sitemap.xml
+Sitemap: https://ssnellutla.vercel.app/sitemap.xml
